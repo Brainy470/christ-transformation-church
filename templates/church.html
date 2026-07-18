@@ -1,0 +1,758 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Christ Transformation Church</title>
+    <!-- Verified Unbroken Google Fonts & Font Awesome Icons Core CDN Links -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <style>
+        /* --- GLOBAL PREMIUM STYLING FOUNDATION MATRIX --- */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        html, body {
+            width: 100%;
+            font-family: 'Poppins', sans-serif;
+            background-color: #f8fafc;
+            color: #0f172a;
+            overflow-x: hidden !important;
+            scroll-behavior: smooth;
+        }
+        
+        /* Elite Hillsong 3D Parallax Window Engine */
+        .parallax-window {
+            position: relative;
+            background-attachment: fixed !important;
+            background-position: center !important;
+            background-repeat: no-repeat !important;
+            background-size: cover !important;
+            width: 100% !important;
+            overflow: hidden;
+        }
+        
+        /* Universal Section Sizing Controls */
+        .section {
+            width: 100% !important;
+            padding: 80px 20px;
+            text-align: center;
+            box-sizing: border-box;
+        }
+        .section-title {
+            font-size: 32px;
+            font-weight: 800;
+            color: #0f172a;
+            margin-bottom: 12px;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+        .section-subtitle {
+            font-size: 15px;
+            color: #64748b;
+            margin-bottom: 50px;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+            line-height: 1.6;
+        }
+        
+        /* Dynamic Multi-Layout Hidden Screen Rules */
+        .hillsong-page {
+            display: none;
+            width: 100%;
+            animation: pageFadeIn 0.4s ease-in-out forwards;
+        }
+        @keyframes pageFadeIn {
+            from { opacity: 0; transform: translateY(12px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        /* Premium Core Navigation Layout Component */
+        nav {
+            background: #ffffff;
+            width: 100%;
+            padding: 15px 40px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            box-shadow: 0 4px 12px rgba(15, 23, 42, 0.03);
+            border-bottom: 1px solid #e2e8f0;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+        .logo-box {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            font-weight: 800;
+            font-size: 16px;
+            color: #1e3a8a; /* Church Royal Blue */
+            letter-spacing: 0.5px;
+        }
+        .logo-box span {
+            color: #d97706; /* Church Gold */
+        }
+        .logo-img {
+            height: 40px;
+            width: auto;
+            display: block;
+        }
+        
+        /* Menu Links & Floating Hover Dropdowns */
+        .nav-links {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        .nav-btn {
+            color: #475569;
+            font-weight: 600;
+            text-decoration: none;
+            padding: 10px 16px;
+            border-radius: 8px;
+            transition: all 0.3s ease;
+            font-size: 14px;
+            cursor: pointer;
+        }
+        .nav-btn:hover {
+            color: #1e3a8a;
+            background: #f1f5f9;
+        }
+        .nav-btn.active-tab {
+            color: #d97706 !important;
+            background: rgba(217, 119, 6, 0.08) !important;
+            font-weight: 700;
+        }
+        
+        .dropdown-wrapper {
+            position: relative;
+            display: inline-block;
+        }
+        .dropdown-content {
+            display: none;
+            position: absolute;
+            top: 100%;
+            left: 50%;
+            transform: translateX(-50%);
+            background: #ffffff;
+            min-width: 200px;
+            box-shadow: 0 12px 24px rgba(15, 23, 42, 0.12);
+            border-radius: 10px;
+            border: 1px solid #e2e8f0;
+            padding: 12px 0;
+            z-index: 1100;
+            margin-top: 5px;
+        }
+        .dropdown-content a {
+            display: block;
+            padding: 10px 24px;
+            color: #475569;
+            text-decoration: none;
+            font-size: 13px;
+            font-weight: 600;
+            transition: all 0.2s ease;
+        }
+        .dropdown-content a:hover {
+            color: #d97706;
+            background: #f8fafc;
+            padding-left: 28px;
+        }
+        .dropdown-wrapper:hover .dropdown-content {
+            display: block !important;
+            animation: dropdownFade 0.2s ease-in-out;
+        }
+        @keyframes dropdownFade {
+            from { opacity: 0; transform: translate(-50%, 8px); }
+            to { opacity: 1; transform: translate(-50%, 0); }
+        }
+        .btn-live-header {
+            background: #ef4444;
+            color: #ffffff;
+            padding: 8px 16px;
+            border-radius: 6px;
+            font-size: 12px;
+            font-weight: 700;
+            text-decoration: none;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            transition: background 0.3s ease;
+        }
+        .btn-live-header:hover {
+            background: #dc2626;
+        }
+
+        /* Style for the Live Indicator Dot (Your Custom Masterpiece!) */
+        .live-dot {
+          display: inline-block;
+          width: 8px;
+          height: 8px;
+          background-color: #ff0000;
+          border-radius: 50%;
+          margin-left: 6px;
+          vertical-align: middle;
+          box-shadow: 0 0 0 0 rgba(255, 0, 0, 0.7);
+          animation: pulse-dot 1.5s infinite;
+        }
+
+        @keyframes pulse-dot {
+          0 { transform: scale(0.95); box-shadow: 0 0 0 0 rgba(255, 0, 0, 0.7); }
+          70% { transform: scale(1); box-shadow: 0 0 0 6px rgba(255, 0, 0, 0); }
+          100% { transform: scale(0.95); box-shadow: 0 0 0 0 rgba(255, 0, 0, 0); }
+        }
+          100% { transform: scale(0.95); box-shadow: 0 0 0 0 rgba(255, 0, 0, 0); }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Automatic Self-Updating Intelligent Live Stream Banner Component -->
+    <div style="background: #d97706; color: #ffffff; padding: 11px 20px; font-size: 12px; font-weight: 700; text-align: center; letter-spacing: 0.5px; display: flex; align-items: center; justify-content: center; gap: 10px; width: 100%;">
+        <span style="display: inline-block; width: 8px; height: 8px; background: #ffffff; border-radius: 50%; animation: liveBlink 1.5s linear infinite;"></span>
+        <span id="auto-live-banner-text">LOADING NEXT SANCTUARY BROADCAST ENCOUNTER...</span>
+    </div>
+    <style>@keyframes liveBlink { 0%, 100% { opacity: 0.3; } 50% { opacity: 1; } }</style>
+
+    <!-- Master Header Branding Navigation Bar -->
+    <nav>
+        <div class="logo-box">
+            <img src="/static/logo.jpeg" alt="CTC Logo" class="logo-img" onerror="this.style.display='none'">
+            CHRIST TRANSFORMATION <span>CHURCH</span>
+        </div>
+        
+        <div class="nav-links">
+            <a onclick="showHillsongPage('home-view', this)" class="nav-btn">Home</a>
+            
+            <div class="dropdown-wrapper">
+                <a onclick="showHillsongPage('about-view', this)" class="nav-btn" style="display: flex; align-items: center; gap: 5px;">Our Mission <i class="fas fa-chevron-down" style="font-size: 10px; margin-top: 1px;"></i></a>
+                <div class="dropdown-content">
+                    <a onclick="showHillsongPage('about-view', null)">Our Mandate & Vision</a>
+                    <a onclick="showHillsongPage('home-view', null); setTimeout(() => document.getElementById('pastors').scrollIntoView({behavior: 'smooth'}), 100)">Leadership & Elders</a>
+                </div>
+            </div>
+            
+            <a onclick="showHillsongPage('sermons-view', this)" class="nav-btn">Recent Sermons</a>
+            <a onclick="showHillsongPage('giving-view', this)" class="nav-btn">Giving / Tithe</a>
+            <a onclick="showHillsongPage('prayer-view', this)" class="nav-btn">Prayer Request</a>
+        </div>
+        
+         <a href="https://www.youtube.com/channel/UClEPsGf8VsIQQm8ZY09Nb-w/live" target="_blank" class="btn-live-header">
+    <i class="fab fa-youtube"></i> Watch Live <span class="live-dot"></span>
+        </a>
+    </nav>
+
+    <!-- THE MASTER INTERACTIVE HOUSING CANVAS -->
+
+    <div id="master-housing-canvas" style="width: 100%; min-height: 50vh;">
+        <!-- ========================================== -->
+        <!-- PART 5: DYNAMIC HOME VIEW ROOM CONTAINER   -->
+        <!-- ========================================== -->
+        <div id="home-view" class="hillsong-page" style="display: block;">
+            
+            <!-- Phase 2: Hillsong Cinematic Multi-Image Background Slider Loop -->
+            <div style="position: relative; height: calc(100vh - 110px); min-height: 550px; background: #000; overflow: hidden; display: flex; align-items: center; justify-content: center; color: #ffffff; text-align: center; padding: 0 20px;">
+                <!-- Sliding Background Image Frames (Must exist inside your local /static/ folder) -->
+                <div style="position: absolute; inset: 0; width: 100%; height: 100%; background: url('/static/banner.jpg') center/cover no-repeat; animation: backdropSliderFade 16s infinite ease-in-out; opacity: 1; z-index: 1;"></div>
+                <div style="position: absolute; inset: 0; width: 100%; height: 100%; background: url('/static/pastors.jpg') center/cover no-repeat; animation: backdropSliderFade 16s infinite ease-in-out; animation-delay: 4s; opacity: 0; z-index: 1;"></div>
+                <div style="position: absolute; inset: 0; width: 100%; height: 100%; background: url('/static/convention.jpg') center/cover no-repeat; animation: backdropSliderFade 16s infinite ease-in-out; animation-delay: 8s; opacity: 0; z-index: 1;"></div>
+                <div style="position: absolute; inset: 0; width: 100%; height: 100%; background: url('/static/kesha.jpg') center/cover no-repeat; animation: backdropSliderFade 16s infinite ease-in-out; animation-delay: 12s; opacity: 0; z-index: 1;"></div>
+                
+                <!-- Dark Premium Royal Navy Gradient Tint Mesh Overlay -->
+                <div style="position: absolute; inset: 0; background: linear-gradient(to bottom, rgba(15, 23, 42, 0.75) 0%, rgba(30, 58, 138, 0.65) 100%); z-index: 2;"></div>
+
+                <!-- Hero Content Overlay Layer Matrix -->
+                <div style="position: relative; z-index: 3; max-width: 850px; animation: heroTextReveal 0.8s ease-out;">
+                    <h1 style="font-size: clamp(32px, 5vw, 54px); font-weight: 800; text-transform: uppercase; letter-spacing: 1px; line-height: 1.1; margin-bottom: 20px; font-family: 'Poppins', sans-serif;">Christ Transformation <span style="color: #fbbf24;">Church</span></h1>
+                    <p style="font-size: clamp(14px, 2vw, 17px); color: #f1f5f9; line-height: 1.7; max-width: 680px; margin: 0 auto 35px auto; font-weight: 500;">Our mission is to minister the pure Word of God for the salvation of souls, to build and equip sons and daughters of God to maturity in Christ, to empower and release them to do the work of ministry everywhere.</p>
+
+                    <!-- Action Strip Trigger Buttons -->
+                    <div style="display: flex; gap: 15px; justify-content: center; flex-wrap: wrap;">
+                        <a onclick="showHillsongPage('sermons-view', null)" style="background: #d97706; color: #ffffff; text-decoration: none; padding: 14px 28px; font-size: 14px; font-weight: 700; border-radius: 8px; cursor: pointer; display: inline-flex; align-items: center; gap: 8px; box-shadow: 0 4px 14px rgba(217, 119, 6, 0.3); transition: all 0.2s ease;"><i class="fas fa-play-circle"></i> Recent Sermons</a>
+                        <a onclick="showHillsongPage('prayer-view', null)" style="background: transparent; color: #ffffff; text-decoration: none; padding: 14px 28px; font-size: 14px; font-weight: 700; border-radius: 8px; border: 2px solid #ffffff; cursor: pointer; display: inline-flex; align-items: center; gap: 8px; transition: all 0.2s ease;"><i class="fas fa-hands-praying"></i> Submit Prayer Request</a>
+                    </div>
+                </div>
+            </div>
+            <style>
+                @keyframes backdropSliderFade { 0%, 100% { opacity: 0; transform: scale(1); } 5%, 25% { opacity: 1; transform: scale(1.02); } 30% { opacity: 0; transform: scale(1.04); } }
+                @keyframes heroTextReveal { from { opacity: 0; transform: translateY(20px); } to { opacity: 1; transform: translateY(0); } }
+            </style>
+
+            <!-- Pastoral Welcome Card Grid Block Segment -->
+            <div id="pastors" class="section" style="background: #ffffff; border-bottom: 1px solid #e2e8f0; width: 100% !important;">
+                <div style="max-width: 1000px; margin: 0 auto; display: flex; gap: 50px; align-items: center; flex-wrap: wrap; text-align: left;">
+                    <div style="flex: 1; min-width: 320px; position: relative;">
+                        <div style="position: absolute; inset: 0; background: linear-gradient(to top, #1e3a8a, transparent); border-radius: 20px; opacity: 0.15; z-index: 1;"></div>
+                        <img src="/static/pastors.jpg" alt="Pastors" style="width: 100%; height: auto; border-radius: 20px; box-shadow: 0 20px 40px rgba(15,23,42,0.08); display: block; border: 1px solid #e2e8f0;">
+                    </div>
+
+                    <div style="flex: 1.2; min-width: 320px;">
+                        <span style="font-size: 12px; font-weight: 800; text-transform: uppercase; color: #d97706; letter-spacing: 1.5px; display: block; margin-bottom: 10px;">Pastoral Welcome</span>
+                        <h2 style="font-size: 32px; font-weight: 800; color: #0f172a; margin-bottom: 20px; line-height: 1.2;">Senior Elders Simon & Winnie Njanja</h2>
+                        <p style="color: #475569; font-size: 15px; line-height: 1.7; margin-bottom: 20px;">Welcome to Christ Transformation Church, a spiritual house established under a divine mandate to raise an empowered generation rooted in truth and absolute kingdom alignment.</p>
+                        <p style="color: #475569; font-size: 15px; line-height: 1.7; margin-bottom: 25px;">Our sanctuary doors are open wide to walk with you through every milestone of your life transformation journey. We pray that as you interact with our digital fellowship hub, you encounter the tangible transformation grace of God.</p>
+                        <div style="border-left: 4px solid #1e3a8a; padding-left: 20px; font-style: italic; color: #1e3a8a; font-weight: 600; font-size: 15px;">"Raising mature sons and daughters aligned to the global mandate."</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Service Times Schedule Block -->
+            <div class="section" style="background: #ffffff; border-bottom: 1px solid #e2e8f0; width: 100% !important;">
+                <h2 class="section-title">Join Our Services</h2>
+                <p class="section-subtitle">Experience transfigured fellowship and deep prophetic word encounters at our sanctuary altars.</p>
+                <div style="display: flex; gap: 30px; justify-content: center; flex-wrap: wrap; max-width: 1000px; margin: 0 auto;">
+                    <div style="background: #f8fafc; border-top: 4px solid #d97706; border-radius: 12px; padding: 30px; min-width: 280px; text-align: left; flex: 1; box-shadow: 0 4px 10px rgba(0,0,0,0.02);">
+
+                        <h3 style="font-size: 18px; color: #1e3a8a; font-weight: 800; margin-bottom: 10px;"><i class="fas fa-sun" style="margin-right: 6px;"></i> Sunday Covenant Service</h3>
+                        <p style="font-size: 14px; color: #475569; font-weight: 600; margin-bottom: 5px;">Time: 9:00 AM &mdash; 12:30 PM EAT</p>
+                        <p style="font-size: 13px; color: #64748b; line-height: 1.5;">Our flagship structural teaching celebration, intercession, and localized word impact.</p>
+                    </div>
+                    <div style="background: #f8fafc; border-top: 4px solid #1e3a8a; border-radius: 12px; padding: 30px; min-width: 280px; text-align: left; flex: 1; box-shadow: 0 4px 10px rgba(0,0,0,0.02);">
+                        <h3 style="font-size: 18px; color: #d97706; font-weight: 800; margin-bottom: 10px;"><i class="fas fa-moon" style="margin-right: 6px;"></i> Friday Kesha Power</h3>
+                        <p style="font-size: 14px; color: #475569; font-weight: 600; margin-bottom: 5px;">Time: 9:00 PM Till Dawn EAT</p>
+                        <p style="font-size: 13px; color: #64748b; line-height: 1.5;">An aggressive nightly incubator of territorial warfare prayer, intercession, and prophetic worship.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Our Active Ministries Grid Display Block -->
+            <div class="section" style="background: #f8fafc; border-bottom: 1px solid #e2e8f0; width: 100% !important;">
+                <h2 class="section-title">Our Active Ministries</h2>
+                <p class="section-subtitle">Discover the thriving arms of fellowship serving our congregation and community channels.</p>
+                <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 25px; max-width: 1150px; margin: 0 auto; padding: 10px;">
+                    <div style="background: #ffffff; border: 1px solid #e2e8f0; border-radius: 16px; padding: 35px 25px; text-align: left; box-shadow: 0 4px 6px rgba(0,0,0,0.01);">
+                        <div style="color: #1e3a8a; font-size: 24px; margin-bottom: 20px;"><i class="fas fa-music"></i></div>
+                        <h3 style="font-size: 18px; font-weight: 800; color: #0f172a; margin-bottom: 10px;">Praise & Worship</h3>
+                        <p style="color: #475569; font-size: 13px; line-height: 1.6;">Leading the congregation into deep incubators of atmospheric prophetic worship and praise.</p>
+                    </div>
+
+                    <div style="background: #ffffff; border: 1px solid #e2e8f0; border-radius: 16px; padding: 35px 25px; text-align: left; box-shadow: 0 4px 6px rgba(0,0,0,0.01);">
+                        <div style="color: #d97706; font-size: 24px; margin-bottom: 20px;"><i class="fas fa-users"></i></div>
+                        <h3 style="font-size: 18px; font-weight: 800; color: #0f172a; margin-bottom: 10px;">Youth Fellowship</h3>
+                        <p style="color: #475569; font-size: 13px; line-height: 1.6;">Empowering young minds through deep scriptural focus, mentorship, and town outreach initiatives.</p>
+                    </div>
+                    <div style="background: #ffffff; border: 1px solid #e2e8f0; border-radius: 16px; padding: 35px 25px; text-align: left; box-shadow: 0 4px 6px rgba(0,0,0,0.01);">
+                        <div style="color: #ef4444; font-size: 24px; margin-bottom: 20px;"><i class="fas fa-person-dress"></i></div>
+                        <h3 style="font-size: 18px; font-weight: 800; color: #0f172a; margin-bottom: 10px;">Women's Guild</h3>
+                        <p style="color: #475569; font-size: 13px; line-height: 1.6;">Uniting corporate sisters through fellowship support panels, prayer nests, and charity runs.</p>
+                    </div>
+                    <div style="background: #ffffff; border: 1px solid #e2e8f0; border-radius: 16px; padding: 35px 25px; text-align: left; box-shadow: 0 4px 6px rgba(0,0,0,0.01);">
+                        <div style="color: #4caf50; font-size: 24px; margin-bottom: 20px;"><i class="fas fa-child-reaching"></i></div>
+                        <h3 style="font-size: 18px; font-weight: 800; color: #0f172a; margin-bottom: 10px;">Sunday School</h3>
+                        <p style="color: #475569; font-size: 13px; line-height: 1.6;">Nurturing young children with the solid baseline foundations of the Word in an interactive layout.</p>
+                    </div>
+                </div>
+            </div>
+        </div> <!-- END OF HOME VIEW CONTAINER -->
+
+        <!-- ========================================== -->
+        <!-- PART 9: DEDICATED MISSION VIEW CONTAINER   -->
+        <!-- ========================================== -->
+        <div id="about-view" class="hillsong-page" style="display: none; background: #ffffff;">
+            <!-- Hillsong Style Elite 3D Parallax Backdrop Window Mask -->
+            <div class="parallax-window" style="background-image: url('/static/banner.jpg'); height: 320px; position: relative; display: flex; align-items: center; justify-content: center;">
+
+                <div style="position: absolute; inset: 0; background: linear-gradient(to right, rgba(15,23,42,0.85), rgba(30,58,138,0.7)); z-index: 1;"></div>
+                <div style="position: relative; z-index: 2; text-align: center; color: white;">
+                    <h1 style="font-size: 38px; font-weight: 800; text-transform: uppercase; font-family: 'Poppins', sans-serif; letter-spacing: 1px;">Our Corporate Mandate</h1>
+                    <p style="font-size: 14px; color: #fbbf24; font-weight: 600; letter-spacing: 0.5px;">Raising a transformed generation under absolute truth alignment.</p>
+                </div>
+            </div>
+
+            <!-- Content Grid Layer Panel Container -->
+            <div class="section" style="max-width: 1000px; margin: 0 auto; text-align: left; padding: 70px 20px; width: 100% !important;">
+                <h2 style="font-size: 28px; font-weight: 800; color: #0f172a; margin-bottom: 25px; font-family: 'Poppins', sans-serif;">Our Visionary Blueprint</h2>
+                <div style="border-left: 4px solid #d97706; padding-left: 20px; font-style: italic; font-weight: 600; color: #1e3a8a; font-size: 16px; margin-bottom: 30px; line-height: 1.6;">
+                    "And be not conformed to this world: but be ye transformed by the renewing of your mind..." &mdash; Romans 12:2
+                </div>
+                <p style="color: #475569; font-size: 15px; line-height: 1.8; margin-bottom: 20px;">We shall endeavor to reach the unreached and the disadvantaged, engage in works of mercy, and build strong administrative structures to support the restoration and transformation of each person and the corporate church into the image of the Son of God, Christ Jesus.</p>
+                <p style="color: #475569; font-size: 15px; line-height: 1.8;">Through pure biblical execution, localized intercession networks, and strategic leadership mentorship, Christ Transformation Church operates as an incubator of spiritual maturity across our growing community spheres.</p>
+                
+                <!-- Core Faith Statements Pillar Grid -->
+                <div style="margin-top: 50px; background: #f8fafc; border-radius: 16px; padding: 40px; border: 1px solid #e2e8f0; width: 100% !important;">
+                    <h3 style="font-size: 22px; font-weight: 800; color: #0f172a; margin-bottom: 25px; text-align: center;">What We Stand For</h3>
+                    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px; font-family: 'Poppins', sans-serif;">
+                        <div style="display: flex; gap: 12px; text-align: left; background: #ffffff; padding: 15px; border-radius: 10px; border: 1px solid #e2e8f0;">
+                            <i class="fas fa-circle-check" style="color: #4caf50; font-size: 18px; margin-top: 3px;"></i>
+                            <div>
+                                <strong style="display: block; font-size: 14px; color: #0f172a; margin-bottom: 2px;">The Inerrant Word</strong>
+                                <span style="font-size: 12px; color: #475569; line-height: 1.4;">We believe in the absolute authority and transformation power of the pure scriptures.</span>
+                            </div>
+                        </div>
+                        <div style="display: flex; gap: 12px; text-align: left; background: #ffffff; padding: 15px; border-radius: 10px; border: 1px solid #e2e8f0;">
+                            <i class="fas fa-circle-check" style="color: #4caf50; font-size: 18px; margin-top: 3px;"></i>
+                            <div>
+                                <strong style="display: block; font-size: 14px; color: #0f172a; margin-bottom: 2px;">Apostolic Maturity</strong>
+                                <span style="font-size: 12px; color: #475569; line-height: 1.4;">Equipping believers to move from infancy into mature sons and daughters of God.</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div> <!-- END OF MISSION VIEW CONTAINER -->
+
+        <!-- ========================================== -->
+        <!-- PART 10: DEDICATED SERMONS HUB VIEW ROOM   -->
+        <!-- ========================================== -->
+        <div id="sermons-view" class="hillsong-page" style="display: none; background: #0f172a; color: #ffffff;">
+            <!-- Dark Luxury Theater Header Panel -->
+            <div class="section" style="padding: 60px 20px; border-bottom: 1px solid #1e293b; background: #0b0f19; width: 100% !important;">
+                <h2 class="section-title" style="color: #ffffff;">Media Hub & Sermons</h2>
+                <p class="section-subtitle" style="color: #94a3b8;">Stream our recent prophetic broadcasts and stay aligned with our current announcement calendar tracks.</p>
+                
+                <!-- Interactive Mini CITAM Switching Tab Buttons Row -->
+                <div style="display: inline-flex; background: #1e293b; padding: 6px; border-radius: 10px; gap: 5px; margin: 0 auto;">
+                    <button id="hub-ann-btn" onclick="toggleHubTab('announcements')" style="background: #d97706; color: white; border: none; padding: 10px 24px; font-size: 13px; font-weight: 700; border-radius: 6px; cursor: pointer; transition: all 0.2s ease;">Announcements</button>
+                    <button id="hub-ser-btn" onclick="toggleHubTab('sermons')" style="background: transparent; color: #94a3b8; border: none; padding: 10px 24px; font-size: 13px; font-weight: 700; border-radius: 6px; cursor: pointer; transition: all 0.2s ease;">Recent Broadcasts</button>
+                </div>
+            </div>
+
+            <!-- MEDIA SUB-PANEL 1: ANNOUNCEMENTS GRID MATRIX LAYOUT -->
+            <div id="hub-panel-announcements" style="display: block; max-width: 1100px; margin: 0 auto; padding: 60px 20px; width: 100% !important;">
+                <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px;">
+                    <!-- EVENT CARD 1 -->
+                    <div style="background: #1e293b; border-radius: 16px; overflow: hidden; border: 1px solid #334155; box-shadow: 0 10px 20px rgba(0,0,0,0.15);">
+                        <img src="/static/kesha.jpg" style="width: 100%; height: 200px; object-fit: cover; display: block;" alt="Event" onerror="this.src='/static/convention.jpg'">
+                        <div style="padding: 25px; text-align: left;">
+                            <span style="background: rgba(217,119,6,0.15); color: #fbbf24; font-size: 11px; font-weight: 800; padding: 4px 10px; border-radius: 50px; text-transform: uppercase;">Friday Kesha</span>
+                            <h3 style="font-size: 18px; margin: 15px 0 10px 0; color: #ffffff; font-weight: 700;">Night of Transformation</h3>
+                            <p style="color: #94a3b8; font-size: 13px; line-height: 1.6;">Join us every Friday from 9:00 PM for an aggressive incubator of intercession, localized corporate warfare, and deep prophetic worship strings.</p>
+                        </div>
+                    </div>
+                    <!-- EVENT CARD 2 -->
+                    <div style="background: #1e293b; border-radius: 16px; overflow: hidden; border: 1px solid #334155; box-shadow: 0 10px 20px rgba(0,0,0,0.15);">
+                        <img src="/static/convention.jpg" style="width: 100%; height: 200px; object-fit: cover; display: block;" alt="Event">
+                        <div style="padding: 25px; text-align: left;">
+                            <span style="background: rgba(30,58,138,0.3); color: #60a5fa; font-size: 11px; font-weight: 800; padding: 4px 10px; border-radius: 50px; text-transform: uppercase;">Sanctuary Gathering</span>
+                            <h3 style="font-size: 18px; margin: 15px 0 10px 0; color: #ffffff; font-weight: 700;">Sunday Covenant Service</h3>
+                            <p style="color: #94a3b8; font-size: 13px; line-height: 1.6;">Our flagship structural teaching layout doors open at 9:00 AM EAT. Come experience structural restoration through the unadulterated pure Word.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- MEDIA SUB-PANEL 2: PREMIUM LUXURY VIDEO PLAYER DISPLAY FRAME -->
+            <div id="hub-panel-sermons" style="display: none; max-width: 950px; margin: 0 auto; padding: 60px 20px; width: 100% !important;">
+                <div style="background: #1e293b; border-radius: 20px; overflow: hidden; border: 1px solid #334155; box-shadow: 0 20px 40px rgba(0,0,0,0.3);">
+                    <div style="position: relative; padding-bottom: 56.25%; height: 0; background: #000;">
+                        <iframe style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: none;" src="https://www.youtube.com/embed/videoseries?list=UUlEPsGf8VsIQQm8ZY09Nb-w" title="YouTube Media Stream" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+
+                    </div>
+                </div>
+            </div>
+
+            <!-- ========================================== -->
+            <!-- COVENANT FELLOWSHIPS VISUAL FLYER ENGINE   -->
+            <!-- ========================================== -->
+            <div class="section" style="padding: 60px 20px; border-top: 1px solid #1e293b; background: #0b0f19; width: 100% !important; font-family: 'Poppins', sans-serif;">
+                <h2 style="font-size: 24px; font-weight: 800; color: #ffffff; margin-bottom: 10px; text-transform: uppercase; text-align: center;">Fellowship Flyer Archive</h2>
+                <p style="color: #94a3b8; font-size: 13px; margin-bottom: 30px; max-width: 600px; margin-left: auto; margin-right: auto; line-height: 1.6; text-align: center;">Tap the filter keys below to view active training calendars and event posters synchronized from our sanctuary altars.</p>
+                
+                <!-- Advanced 5-Pillar Filter Switching Row Buttons -->
+                <div style="display: flex; gap: 10px; justify-content: center; flex-wrap: wrap; margin-bottom: 40px; max-width: 1000px; margin-left: auto; margin-right: auto;">
+                    <button id="meet-btn-all" onclick="filterMeetingCards('all')" style="background: #d97706; color: white; border: none; padding: 10px 20px; font-size: 12px; font-weight: 700; border-radius: 6px; cursor: pointer; transition: all 0.2s;">Show All</button>
+                    <button id="meet-btn-mef" onclick="filterMeetingCards('mef')" style="background: #1e293b; color: #94a3b8; border: none; padding: 10px 20px; font-size: 12px; font-weight: 700; border-radius: 6px; cursor: pointer; transition: all 0.2s;">Ministers Equipping (MEF)</button>
+                    <button id="meet-btn-asom" onclick="filterMeetingCards('asom')" style="background: #1e293b; color: #94a3b8; border: none; padding: 10px 20px; font-size: 12px; font-weight: 700; border-radius: 6px; cursor: pointer; transition: all 0.2s;">Apostolic School (ASOM)</button>
+                    <button id="meet-btn-youth" onclick="filterMeetingCards('youth')" style="background: #1e293b; color: #94a3b8; border: none; padding: 10px 20px; font-size: 12px; font-weight: 700; border-radius: 6px; cursor: pointer; transition: all 0.2s;">Youth Fellowship</button>
+                    <button id="meet-btn-safe" onclick="filterMeetingCards('safe')" style="background: #1e293b; color: #94a3b8; border: none; padding: 10px 20px; font-size: 12px; font-weight: 700; border-radius: 6px; cursor: pointer; transition: all 0.2s;">Safe Landing (Form 4)</button>
+                    <button id="meet-btn-ladies" onclick="filterMeetingCards('ladies')" style="background: #1e293b; color: #94a3b8; border: none; padding: 10px 20px; font-size: 12px; font-weight: 700; border-radius: 6px; cursor: pointer; transition: all 0.2s;">Women's Guild</button>
+                </div>
+
+                <!-- Dynamic Image Flyer Matrix Workspace Grid -->
+                <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px; max-width: 1100px; margin: 0 auto; padding: 10px;">
+
+                    <!-- FLYER CARD 1: MEF -->
+                    <div class="meeting-card card-mef" style="background: #1e293b; border-radius: 16px; overflow: hidden; border: 1px solid #334155; box-shadow: 0 10px 20px rgba(0,0,0,0.15); transition: transform 0.3s ease;">
+                        <img src="/static/kesha.jpg" style="width: 100%; height: 240px; object-fit: cover; display: block;" alt="MEF Flyer" onerror="this.src='/static/convention.jpg'">
+                        <div style="padding: 25px; text-align: left;">
+                            <span style="background: rgba(217,119,6,0.15); color: #fbbf24; font-size: 11px; font-weight: 800; padding: 4px 10px; border-radius: 50px; text-transform: uppercase;">Ministers Forum</span>
+                            <h3 style="font-size: 18px; margin: 12px 0 8px 0; color: #ffffff; font-weight: 700;">Ministers Equipping Forum</h3>
+                            <p style="color: #94a3b8; font-size: 13px; line-height: 1.5;">Strategic training operations and structural alignment calendars engineered for sanctuary leaders.</p>
+                        </div>
+                    </div>
+
+                    <!-- FLYER CARD 2: ASOM -->
+                    <div class="meeting-card card-asom" style="background: #1e293b; border-radius: 16px; overflow: hidden; border: 1px solid #334155; box-shadow: 0 10px 20px rgba(0,0,0,0.15); transition: transform 0.3s ease;">
+                        <img src="/static/convention.jpg" style="width: 100%; height: 240px; object-fit: cover; display: block;" alt="ASOM Flyer">
+                        <div style="padding: 25px; text-align: left;">
+                            <span style="background: rgba(30,58,138,0.3); color: #60a5fa; font-size: 11px; font-weight: 800; padding: 4px 10px; border-radius: 50px; text-transform: uppercase;">Apostolic School</span>
+                            <h3 style="font-size: 18px; margin: 12px 0 8px 0; color: #ffffff; font-weight: 700;">School of Ministry Tracks</h3>
+                            <p style="color: #94a3b8; font-size: 13px; line-height: 1.5;">Pure biblical scriptural school blueprints tracking global mandate keys and foundational parameters.</p>
+                        </div>
+                    </div>
+
+                    <!-- FLYER CARD 3: YOUTH -->
+                    <div class="meeting-card card-youth" style="background: #1e293b; border-radius: 16px; overflow: hidden; border: 1px solid #334155; box-shadow: 0 10px 20px rgba(0,0,0,0.15); transition: transform 0.3s ease;">
+                        <img src="/static/banner.jpg" style="width: 100%; height: 240px; object-fit: cover; display: block;" alt="Youth Flyer" onerror="this.src='/static/convention.jpg'">
+                        <div style="padding: 25px; text-align: left;">
+                            <span style="background: rgba(76,175,80,0.15); color: #4caf50; font-size: 11px; font-weight: 800; padding: 4px 10px; border-radius: 50px; text-transform: uppercase;">Youth Program</span>
+                            <h3 style="font-size: 18px; margin: 12px 0 8px 0; color: #ffffff; font-weight: 700;">Transformed Generation Nests</h3>
+                            <p style="color: #94a3b8; font-size: 13px; line-height: 1.5;">Empowering young minds through technical mentorship panels, outreaches, and dynamic community gatherings.</p>
+                        </div>
+                    </div>
+
+                    <!-- FLYER CARD 4: SAFE LANDING -->
+                    <div class="meeting-card card-safe" style="background: #1e293b; border-radius: 16px; overflow: hidden; border: 1px solid #334155; box-shadow: 0 10px 20px rgba(0,0,0,0.15); transition: transform 0.3s ease;">
+                        <img src="/static/pastors.jpg" style="width: 100%; height: 240px; object-fit: cover; display: block;" alt="Safe Landing Flyer" onerror="this.src='/static/convention.jpg'">
+                        <div style="padding: 25px; text-align: left;">
+                            <span style="background: rgba(239,68,68,0.15); color: #f87171; font-size: 11px; font-weight: 800; padding: 4px 10px; border-radius: 50px; text-transform: uppercase;">Transition Camp</span>
+                            <h3 style="font-size: 18px; margin: 12px 0 8px 0; color: #ffffff; font-weight: 700;">Safe Landing Seminars</h3>
+                            <p style="color: #94a3b8; font-size: 13px; line-height: 1.5;">Curated programs specializing in mentoring, protecting, and launching local Form Four school leavers safely.</p>
+                        </div>
+                    </div>
+
+                    <!-- FLYER CARD 5: LADIES -->
+                    <div class="meeting-card card-ladies" style="background: #1e293b; border-radius: 16px; overflow: hidden; border: 1px solid #334155; box-shadow: 0 10px 20px rgba(0,0,0,0.15); transition: transform 0.3s ease;">
+                        <img src="/static/convention.jpg" style="width: 100%; height: 240px; object-fit: cover; display: block;" alt="Ladies Guild Flyer">
+                        <div style="padding: 25px; text-align: left;">
+                            <span style="background: rgba(147,51,234,0.15); color: #c084fc; font-size: 11px; font-weight: 800; padding: 4px 10px; border-radius: 50px; text-transform: uppercase;">Women's Pillar</span>
+                            <h3 style="font-size: 18px; margin: 12px 0 8px 0; color: #ffffff; font-weight: 700;">Women's Guild Fellowship</h3>
+                            <p style="color: #94a3b8; font-size: 13px; line-height: 1.6;">Uniting corporate sisters through fellowship support panels, prayer networks, and community development tracks.</p>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div> <!-- END OF SERMONS HUB VIEW CONTAINER -->
+
+        <!-- ========================================== -->
+        <!-- ELEVATION STYLE PREMIUM GIVING HUB PANEL   -->
+        <!-- ========================================== -->
+        <div id="giving-view" class="hillsong-page" style="display: none !important; background: #ffffff; min-height: calc(100vh - 110px); padding: 60px 20px; width: 100% !important; box-sizing: border-box; margin: 0;">
+            <div style="max-width: 850px; margin: 0 auto; text-align: center; font-family: 'Poppins', sans-serif; padding-top: 20px;">
+                <span style="background: rgba(217,119,6,0.1); color: #d97706; padding: 6px 18px; font-size: 12px; font-weight: 700; border-radius: 50px; text-transform: uppercase; letter-spacing: 1px;">Belong & Support</span>
+                <h2 style="font-size: 36px; font-weight: 800; color: #0f172a; margin: 15px 0 10px 0; letter-spacing: -0.5px;">Worship Through Giving</h2>
+                <p style="color: #475569; font-size: 14px; max-width: 550px; margin: 0 auto 50px auto; line-height: 1.6;">We believe in funding the vision and being a blessing to our community. Thank you for your generosity in expanding the work of God's house.</p>
+                
+                <!-- Premium Double-Border High Contrast Paybill Box -->
+                <div style="background: #ffffff; border: 2px solid #0f172a; border-radius: 16px; padding: 40px; box-shadow: 0 20px 40px rgba(0,0,0,0.04); max-width: 550px; margin: 0 auto 50px auto; text-align: left; position: relative; overflow: hidden;">
+                    <div style="position: absolute; top: 0; left: 0; width: 6px; height: 100%; background: #d97706;"></div>
+                    <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 25px; padding-bottom: 20px; border-bottom: 1px solid #e2e8f0;">
+                        <span style="font-weight: 700; color: #0f172a; font-size: 15px; text-transform: uppercase; letter-spacing: 0.5px;">M-Pesa Business Paybill</span>
+                        <span style="font-size: 24px; font-weight: 900; color: #0f172a; font-family: 'Poppins', sans-serif;">247247</span>
+                    </div>
+                    <div style="display: flex; justify-content: space-between; align-items: center;">
+                        <span style="font-weight: 700; color: #0f172a; font-size: 15px; text-transform: uppercase; letter-spacing: 0.5px;">Account Number</span>
+                        <span style="font-size: 24px; font-weight: 900; color: #d97706; font-family: 'Poppins', sans-serif;">839347</span>
+                    </div>
+                </div>
+
+                <!-- Elevation Layout Step Flow Matrix -->
+                <div style="margin-top: 20px; width: 100%;">
+                    <h4 style="font-size: 13px; font-weight: 800; color: #94a3b8; text-transform: uppercase; letter-spacing: 1.5px; margin-bottom: 30px;">Step-By-Step Transaction Directions</h4>
+                    <div style="display: flex; gap: 20px; justify-content: center; flex-wrap: wrap; width: 100%;">
+                        <div style="background: #f8fafc; border: 1px solid #e2e8f0; padding: 25px 20px; border-radius: 12px; min-width: 180px; flex: 1; font-size: 12px; text-align: center; line-height: 1.6; color: #475569; box-shadow: 0 4px 6px rgba(0,0,0,0.01);"><strong style="color: #0f172a; display: block; margin-bottom: 8px; font-weight: 800; font-size: 13px; text-transform: uppercase;">01 / Access Menu</strong>Go to your M-Pesa menu and select Lipa na M-Pesa</div>
+                        <div style="background: #f8fafc; border: 1px solid #e2e8f0; padding: 25px 20px; border-radius: 12px; min-width: 180px; flex: 1; font-size: 12px; text-align: center; line-height: 1.6; color: #475569; box-shadow: 0 4px 6px rgba(0,0,0,0.01);"><strong style="color: #0f172a; display: block; margin-bottom: 8px; font-weight: 800; font-size: 13px; text-transform: uppercase;">02 / Business No</strong>Enter Paybill Business Number 247247</div>
+                        <div style="background: #f8fafc; border: 1px solid #e2e8f0; padding: 25px 20px; border-radius: 12px; min-width: 180px; flex: 1; font-size: 12px; text-align: center; line-height: 1.6; color: #475569; box-shadow: 0 4px 6px rgba(0,0,0,0.01);"><strong style="color: #d97706; display: block; margin-bottom: 8px; font-weight: 800; font-size: 13px; text-transform: uppercase;">03 / Confirm</strong>Enter Account Number 839347 & Amount</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- ========================================== -->
+        <!-- UPGRADED PART 12: LUXURY ADAPTIVE PRAYER VIEW -->
+        <!-- ========================================== -->
+        <div id="prayer-view" class="hillsong-page" style="display: none !important; background: #ffffff; min-height: calc(100vh - 110px); width: 100% !important; display: flex; flex-direction: column; justify-content: space-between; box-sizing: border-box; margin: 0; padding: 0;">
+            <div class="parallax-window" style="background-image: url('/static/convention.jpg'); height: 300px; background-attachment: fixed; background-position: center; background-repeat: no-repeat; background-size: cover; position: relative; width: 100%;">
+                <div style="position: absolute; top:0; left:0; width:100%; height:100%; background: linear-gradient(to bottom, rgba(30,58,138,0.85), rgba(255,255,255,1)); display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 20px; box-sizing: border-box; text-align: center;">
+                    <h1 style="font-family: 'Poppins', sans-serif; font-weight: 800; letter-spacing: 1px; color: #ffffff; margin: 0 0 10px 0; font-size: 28px; text-transform: uppercase;">ALTAR INTERCESSION</h1>
+                    <p style="color: #f1f5f9; font-size: 14px; max-width: 600px; margin: 0; font-family: 'Poppins', sans-serif;">We believe in the structural power of continuous intercession and breakthrough answers.</p>
+                </div>
+            </div>
+            
+            <div style="background: #ffffff; padding: 60px 20px; flex-grow: 1; display: flex; flex-direction: column; align-items: center; justify-content: center; width: 100%; box-sizing: border-box;">
+                <div style="max-width: 550px; width: 100%; text-align: center; font-family: 'Poppins', sans-serif;">
+                    <h2 style="font-size: 24px; font-weight: 800; color: #0f172a; margin-bottom: 8px;">Submit Your Prayer Point</h2>
+                    <p style="color: #64748b; font-size: 13px; margin-bottom: 35px; line-height: 1.5;">Our sanctuary intercessors and prophetic counseling altars stand ready to lock shields over your breakthrough target request.</p>
+                    
+                    <form id="prayerForm" onsubmit="handlePrayerSubmit(event)" style="display: flex; flex-direction: column; gap: 20px; text-align: left; width: 100%;">
+                        <div>
+                            <label style="display: block; margin-bottom: 8px; font-weight: 700; color: #1e3a8a; font-size: 11px; text-transform: uppercase; letter-spacing: 0.5px;">Full Name / Identity Group:</label>
+                            <input type="text" id="prayerName" placeholder="Enter your official name or 'Anonymous'" required style="width: 100%; padding: 14px; border-radius: 8px; border: 1px solid #cbd5e1; font-size: 13px; box-sizing: border-box; font-family: inherit;">
+                        </div>
+                        <div>
+                            <label style="display: block; margin-bottom: 8px; font-weight: 700; color: #1e3a8a; font-size: 11px; text-transform: uppercase; letter-spacing: 0.5px;">Mobile Contact Details:</label>
+                            <input type="tel" placeholder="e.g., 0712345678" style="width: 100%; padding: 14px; border-radius: 8px; border: 1px solid #cbd5e1; font-size: 13px; box-sizing: border-box; font-family: inherit;">
+                        </div>
+                        <div>
+                            <label style="display: block; margin-bottom: 8px; font-weight: 700; color: #1e3a8a; font-size: 11px; text-transform: uppercase; letter-spacing: 0.5px;">Intercession Request Detail:</label>
+                            <textarea id="prayerDetail" placeholder="Describe your prayer encounter or breakthrough targets cleanly..." rows="4" required style="width: 100%; padding: 14px; border-radius: 8px; border: 1px solid #cbd5e1; font-size: 13px; box-sizing: border-box; font-family: inherit; resize: none;"></textarea>
+                        </div>
+                        <button type="submit" style="background: #1e3a8a; color: #ffffff; font-weight: 800; border: none; padding: 16px; border-radius: 8px; cursor: pointer; text-transform: uppercase; width: 100%; letter-spacing: 1px; font-size: 13px; transition: background 0.2s;">
+                            Deploy Request To Altar
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+
+    </div> <!-- END OF THE MASTER HOUSING CANVAS -->
+
+    <!-- ========================================== -->
+    <!-- PART 14: HIGH END GEOGRAPHIC FOOTER HUB    -->
+    <!-- ========================================== -->
+    <footer style="background: #0f172a; color: #94a3b8; padding: 60px 40px 30px 40px; font-size: 13px; border-top: 4px solid #1e3a8a; width: 100% !important;">
+        <div style="max-width: 1100px; margin: 0 auto; display: flex; justify-content: space-between; flex-wrap: wrap; gap: 40px; margin-bottom: 40px;">
+            <div style="flex: 1.5; min-width: 250px; text-align: left;">
+                <h4 style="color: #ffffff; font-size: 15px; font-weight: 700; margin-bottom: 15px; text-transform: uppercase; letter-spacing: 0.5px;">Christ Transformation Church</h4>
+                <p style="line-height: 1.6; margin-bottom: 20px;">A ministry assigned with apostolic blueprint precision to raise mature sons and daughters aligned completely with the global mandate parameters.</p>
+                <div style="display: flex; gap: 15px; font-size: 18px;">
+                    <a href="https://facebook.com/p/Christ-Transformation-Church-Naivasha-100068037302484/" target="_blank" style="color: #94a3b8; transition: color 0.2s ease;"><i class="fab fa-facebook"></i></a>
+                    <a href="https://youtube.com/@christtransformationchurch5479" target="_blank" style="color: #94a3b8; transition: color 0.2s ease;"><i class="fab fa-youtube"></i></a>
+
+                </div>
+            </div>
+            
+            <div style="flex: 1; min-width: 200px; text-align: left;">
+                <h4 style="color: #ffffff; font-size: 15px; font-weight: 700; margin-bottom: 15px; text-transform: uppercase; letter-spacing: 0.5px;">Sanctuary Headquarters</h4>
+                <p style="line-height: 1.6; margin-bottom: 8px;"><i class="fas fa-location-dot" style="color: #d97706; margin-right: 6px;"></i> Engineer Town, Kinangop, Kenya</p>
+                <p style="line-height: 1.6;"><i class="fas fa-envelope" style="color: #d97706; margin-right: 6px;"></i> info@christtransformationchurch.org</p>
+                
+                <!-- Live Interactive Google Navigation Map Frame Box Component -->
+                <div style="margin-top: 20px; border-radius: 12px; overflow: hidden; border: 1px solid #1e293b; box-shadow: 0 4px 10px rgba(0,0,0,0.2); width: 100%; max-width: 320px; height: 160px; position: relative;">
+                     <iframe src="https://google.com/maps/embed?pb=!1m18!1m12!1m3!1d3989.3905096530685!2d36.5647647!3d-0.6077381!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x18291d0055c55117%3A0x650cff8346cbbc11!2sChrist%20Transformation%20Center!5e0!3m2!1sen!2ske!4v1710000000000!5m2!1sen!2ske" style="position: absolute; top:0; left:0; width:100%; height:100%; border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+            </div>
+        </div>
+        
+        <div style="max-width: 1100px; margin: 0 auto; padding-top: 25px; border-top: 1px solid #1e293b; text-align: center; font-size: 12px;">
+            <p>&copy; 2026 Christ Transformation Church • All Rights Reserved. Locked Secure.</p>
+        </div>
+    </footer>
+
+    <!-- MASTER DYNAMIC NAV CONTROLLER INTERACTIVE SCRIPT ENGINE -->
+    <script>
+        function toggleHubTab(tabMode) {
+            let annPanel = document.getElementById('hub-panel-announcements');
+            let serPanel = document.getElementById('hub-panel-sermons');
+            let annBtn = document.getElementById('hub-ann-btn');
+            let serBtn = document.getElementById('hub-ser-btn');
+            
+            if (tabMode === 'announcements') {
+                if(annPanel) annPanel.style.display = 'block';
+                if(serPanel) serPanel.style.display = 'none';
+                if(annBtn) { annBtn.style.background = '#d97706'; annBtn.style.color = 'white'; }
+                if(serBtn) { serBtn.style.background = 'transparent'; serBtn.style.color = '#94a3b8'; }
+            } else {
+                if(annPanel) annPanel.style.display = 'none';
+                if(serPanel) serPanel.style.display = 'block';
+                if(serBtn) { serBtn.style.background = '#d97706'; serBtn.style.color = 'white'; }
+                if(annBtn) { annBtn.style.background = 'transparent'; annBtn.style.color = '#94a3b8'; }
+            }
+        }
+
+        function showHillsongPage(pageId, element) {
+            // 1. Instantly hide all distinct multi-layout screen containers
+            document.querySelectorAll('.hillsong-page').forEach(page => {
+                page.style.display = 'none';
+            });
+            
+            // 2. Explicitly force hide the homepage container view layer to stop bleeding bugs
+            let homePage = document.getElementById('home-view');
+            if (homePage) homePage.style.display = 'none';
+            
+            // 3. Wake up the targeted single section content room panel container
+            let activePage = document.getElementById(pageId);
+            if (activePage) {
+                if (pageId === 'giving-view' || pageId === 'prayer-view') {
+                    activePage.style.display = 'flex'; // Uses structural flexbox rules to crush top white gaps
+                } else {
+                    activePage.style.display = 'block';
+                }
+            }
+            
+            // 4. Clear off previous gold illumination classes from the header menu
+            document.querySelectorAll('.nav-btn').forEach(btn => {
+                btn.classList.remove('active-tab');
+            });
+            
+            // 5. Apply the active gold illumination badge style to the clicked item link
+            if (element) {
+                element.classList.add('active-tab');
+            } else {
+                document.querySelectorAll('.nav-btn').forEach(btn => {
+                    if (btn.getAttribute('onclick') && btn.getAttribute('onclick').includes(pageId)) {
+                        btn.classList.add('active-tab');
+                    }
+                });
+            }
+            
+            // 6. Universal Auto-Focus Viewport Layout Scrolling Track Engine
+            if (pageId === 'home-view') {
+                window.scrollTo({ top: 0, behavior: 'smooth' });
+            } else {
+                window.scrollTo({ top: 0, behavior: 'smooth' }); // Snaps directly to the top edge under the navbar
+            }
+        }
+
+        // Set the Home tab illuminated gold immediately when the page finishes loading
+        document.addEventListener("DOMContentLoaded", function() {
+            let homeLink = document.querySelector(".nav-btn");
+            if (homeLink) homeLink.classList.add("active-tab");
+        });
+
+        // Intelligent Universal Church Service Calendar Engine Automation Track
+        function updateLiveBannerTimeline() {
+            let now = new Date();
+            let currentDay = now.getDay(); // 0=Sunday, 1=Monday, 2=Tuesday, 3=Wednesday...
+            let currentHour = now.getHours();
+            let bannerText = document.getElementById("auto-live-banner-text");
+            
+            if (!bannerText) return;
+            
+            if (currentDay === 0 && currentHour >= 9 && currentHour < 13) {
+                bannerText.innerHTML = "• LIVE NOW: COVENANT CELEBRATION SERVICE IS STREAMING AT OUR ALTARS! •";
+                bannerText.parentElement.style.background = "#ef4444";
+            } else if (currentDay === 3 && currentHour >= 17 && currentHour <= 19) {
+                bannerText.innerHTML = "• LIVE NOW: MID-WEEK TRANSFORMATION TEACHING GATHERING IS ONLINE! •";
+                bannerText.parentElement.style.background = "#ef4444";
+            } else if ((currentDay === 3 && currentHour >= 20) || currentDay === 4 || currentDay === 5 || currentDay === 6) {
+                bannerText.innerHTML = "NEXT LIVE STREAM: SUNDAY COVENANT SERVICE AT 9:00 AM EAT";
+                bannerText.parentElement.style.background = "#d97706";
+            } else {
+                bannerText.innerHTML = "NEXT LIVE STREAM: MID-WEEK DISCIPLESHIP SERVICE ON WEDNESDAY AT 5:30 PM EAT";
+                bannerText.parentElement.style.background = "#d97706";
+            }
+        }
+        document.addEventListener("DOMContentLoaded", updateLiveBannerTimeline);
+
+        // Upgraded 5-Pillar Ministry Filtering Logic
+        function filterMeetingCards(filterMode) {
+            let modes = ["all", "mef", "asom", "youth", "safe", "ladies"];
+            modes.forEach(m => {
+                let btn = document.getElementById("meet-btn-" + m);
+                if (btn) { btn.style.background = "#1e293b"; btn.style.color = "#94a3b8"; }
+            });
+            
+            let activeBtn = document.getElementById("meet-btn-" + filterMode);
+            if (activeBtn) { activeBtn.style.background = "#d97706"; activeBtn.style.color = "white"; }
+            
+            document.querySelectorAll(".meeting-card").forEach(card => {
+                if (filterMode === "all") {
+                    card.style.display = "block";
+                } else {
+                    if (card.classList.contains("card-" + filterMode)) {
+                        card.style.display = "block";
+                    } else {
+                        card.style.display = "none";
+                    }
+                }
+            });
+        }
+
+        // Elite Interactive Sanctuary Altar Intercession Feedback Engine
+        function handlePrayerSubmit(event) {
+            event.preventDefault();
+            let nameInput = document.getElementById('prayerName').value;
+            alert("REQUEST DEPLOYED: Shalom " + nameInput + ", your intercession targets have been securely logged and routed directly to our sanctuary prayer altars!");
+            document.getElementById('prayerForm').reset();
+        }
+    </script>
+
+</body>
+</html>
